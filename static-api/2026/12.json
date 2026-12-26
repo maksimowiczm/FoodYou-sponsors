@@ -18,5 +18,15 @@
         "inEuro": "12",
         "sponsorshipDate": "2026-12-14T12:59:07Z",
         "method": "Ko-fi"
+    },
+    {
+        "id": 2026120003,
+        "sponsor": "Somebody",
+        "message": null,
+        "amount": "3",
+        "currency": "EUR",
+        "inEuro": "3",
+        "sponsorshipDate": "2026-12-26T22:05:17Z",
+        "method": "Ko-fi"
     }
 ]

@@ -28,5 +28,15 @@
         "inEuro": "3",
         "sponsorshipDate": "2026-12-26T22:05:17Z",
         "method": "Ko-fi"
+    },
+    {
+        "id": 2026120004,
+        "sponsor": "Huck",
+        "message": null,
+        "amount": "20",
+        "currency": "EUR",
+        "inEuro": "20",
+        "sponsorshipDate": "2026-12-29T21:25:49Z",
+        "method": "Ko-fi"
     }
 ]
